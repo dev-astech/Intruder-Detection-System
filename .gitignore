@@ -1,0 +1,38 @@
+# Conda / Python environments
+intruder-env/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Personal face datasets and biometric data
+dataset/
+embeddings.pt
+
+# YOLO model weights
+yolov8n.pt
+*.pt
+
+# Intruder logs and captured images
+intruder_logs/
+*.jpg
+*.jpeg
+*.png
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
