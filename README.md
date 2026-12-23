@@ -126,7 +126,7 @@ intruder_system/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Intruder-Detection-System.git
+git clone https://github.com/dev-astech/Intruder-Detection-System.git
 
 cd Intruder-Detection-System
 ```
